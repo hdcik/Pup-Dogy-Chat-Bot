@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pup Dogy</title>
+
+  <!-- Google Fonts for Icons -->
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="dog-chatbot-ai">
+    <!-- Header -->
+    <div class="dog-chatbot-header">
+      <div class="header-info">
+        <div class="logo-text">🐶 Pup Dogy </div>
+      </div>
+    </div>
+
+    <!-- Chat Body -->
+    <div class="dog-chatbot-body">
+      <div class="message bot-message">
+        <div class="bot-message-text">Hey there! 🐾<br>I'm your friendly Pup Dogy. How can I make your tail wag today?</div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="dog-chatbot-footer">
+      <form class="chatbot-form" onsubmit="sendMessage(event)">
+        <textarea
+          id="userInputMessage"
+          class="input-message"
+          placeholder="Type your message..."
+        ></textarea>
+        <div class="chatbot-controls">
+          <button type="submit" class="material-symbols-rounded">send</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
